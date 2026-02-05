@@ -190,9 +190,6 @@ export default async function HomePage() {
         </div>
       </section>
     </>
-  );
-<<<<<<< HEAD
+    );
 }
-=======
-}
->>>>>>> 2d49572 (Update project and include .env)
+
